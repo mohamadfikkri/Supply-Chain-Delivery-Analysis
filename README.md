@@ -42,7 +42,7 @@ I then used **Power BI** to calculate and visualise delivery KPIs, compare group
 
 ## Power BI Dashboard
 
-![Supply Chain Delivery Performance Dashboard](Dashboard/DataCoSupplyChain_DeliveryKPI_dahsboard.png)
+![Supply Chain Delivery Performance Dashboard](Dashboard/DataCoSupplyChain_DeliveryKPI_dashboard.png)
 
 The dashboard includes KPI cards for total orders, late orders, late-delivery rate and average schedule variance; comparisons by shipping mode and market; days-delayed analysis; overall delivery status; and filters for market, shipping mode and order date.
 
