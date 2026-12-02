@@ -76,6 +76,16 @@ The dashboard includes KPI cards for total orders, late orders, late-delivery ra
 
 *The original raw dataset is not hosted in this repository.*
 
+## Dataset Source
+
+This project uses the **DataCo SMART SUPPLY CHAIN FOR BIG DATA ANALYSIS** dataset, published by Constante, Silva, and Pereira (2019).
+
+- **Original dataset:** [Mendeley Data](https://data.mendeley.com/datasets/8gx2fvg2k6/5)
+- **Dataset:** Approximately 180,519 order-item records
+- **Data used:** Supply chain orders, shipping modes, scheduled and actual shipping durations, and delivery status
+
+The original raw dataset is not hosted in this repository. The cleaned dataset used for analysis is included for reference.
+  
 ## Skills Demonstrated
 
 Data Cleaning · Data Validation · Excel Formulas · PivotTables · Power Pivot · Power BI · DAX · KPI Design · Data Visualisation · Business Analysis · Insight Generation
