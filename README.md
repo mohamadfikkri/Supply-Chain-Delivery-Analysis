@@ -57,6 +57,7 @@ The dashboard includes KPI cards for total orders, late orders, late-delivery ra
 | Delay duration | Most late orders were **1–2 days** late | Frequent short delays are the main pattern. |
 | Market comparison | Late-delivery rates were around **54–55%** across markets | Poor delivery performance is widespread rather than concentrated in one market. |
 
+**Late-order breakdown:** The days-delayed chart counts distinct Order IDs and applies the same late-delivery-risk filter as the Late Orders KPI. This ensures consistency between the chart and the headline metric.
 **Important:** Late-order counts and late-delivery rates should be considered together. High-volume groups may have more late orders even if their rate is comparatively lower.
 
 ## Recommendations
